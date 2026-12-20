@@ -1,0 +1,198 @@
+#title CUT! into the FUTURE(— •ˆ–Ê)
+#difficulty ‚¨‚É
+#level 10
+#beatchar 12
+#bpm 236.000274658203125
+o           x     o           x           o     
+      x           o           x           o     
+#bpm 236.8751373291015625
+o           x     o           x     x  x  x  x  
+#bpm 236.000274658203125
+o     o           O           o  o  x           
+<===========================>       x           
+O           O     O           O           o     
+#newline
+X        X        X        X        o       o   
+X        X        X        X        o   o   o   
+X        X        X        X        o       o   
+x        x        o  o  x        x        o  o  
+o  x  x  o  x  x  o  x  x  o  x  x  o       o   
+o  x  x  o  x  x  o  x  x  o  x  x  o   o   o   
+x     o o o o     x     o  o  o     x     x     
+      o  o  x     o     x     o     o     o     
+#hs 1.5
+#hs 1 12 24
+<===============>       o     x     o     x  x  
+o     x  x  o     x  x  o     x  x  o  x  o     
+o     x  x  o     x     o  x  x  x  o  x     x  
+o     x  x  o  o  o  o  o           O           
+o x x o     X           o     x  x  o     x  x  
+o     x  x  o     x  x  o     x  x  o  o  o  o  
+o     x  x  o  x  x     o  x  o  x  o  x  o  o  
+x     o  x  o     o  x  o     x  o  x  x  o  o  
+#hs 1.5
+<=======================================>       
+#hs 1
+o     x  x  o     x  x  o     x  x  o  x  o  x  
+o     x  x  o     x  x  o  x  x  x  o  x     x  
+o     x  x  o  o  o  o  o           O           
+o x x o     X           o     x     o  o  o  o  
+o        o        o     o     x  x  o  o  o  o  
+x     x  x  o  x  x     o  x  o  x  o  x  x  x  
+o     x     o  x  o  o  x           X           
+#begingogo
+o     o  o  x     o  o  x     o  x  x  x  o     
+x     o  o  x  o  x  o  x     o  o  x     x     
+x     x x x o     x     o     x  x  o     x     
+o     x  x  x     x     o     x     o     o     
+x     o  o  x     o  o  x     o  o  x  x  o  o  
+o     o  o  x     o  o  o  o  x  x  o  o  x     
+o  o  o  o  x  x  o  o  o  o  x  x  o     o     
+      O     O     O     O           o  o  o     
+x     o  o  x     o  o  x     o  x  x  x  o     
+x     o  o  x  o  x  o  x     o  o  x     x     
+x     x x x o     x     o     x  x  o     x     
+O   o   x   O   o   x   O   x   x   O   x   x   
+O     o  o  x     o  o  x     o  o  x     o  o  
+x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  
+o       o       o   o   o     x           X     
+o       o       o   o   X       x       x       
+#endgogo
+O     o     o     o     o     o     o     o     
+#hs 1.10000002384185791015625
+o   o   o   o   o   o   o   o   o   o   o   o   
+#hs 1.2000000476837158203125
+#hs 1.2999999523162841796875 12 24
+o  o  o  o  o  o  o  o  o o o o o o o o o o o o 
+#beatchar 24
+#hs 1.5
+#hs 1 24 48
+X           X           X                       [@5=====================]                       
+#beatchar 12
+o o o o     x     x     O     x           x     
+O     x           x     O     x     O     x     
+O           x     x     O     x           x     
+O     x           x     O     x     x     o  o  
+o           x     x     O     x           x     
+O     x           x     O     x     O     x     
+O           x     x     O     x           x     
+O     x           x  x  o     x     x     x     
+o o o o     X     o  o  o     o  o  x     o     
+o     o     x     o     o  o  o     x     o     
+o           o  o  o  o  o     o     x  x  o     
+      o     x  o  o  o  x           x     x  x  
+o           o     x     o     x     o  o  x     
+o     x  x  o     x  x  o     x           x  x  
+o  o  x  o  o  o  x  x  o  x  x  x  o  o  x  x  
+o  x  x  x  o  o  o  x  o  o  x     o           
+o     o     o     o     o     o     o     o     
+#hs 1.10000002384185791015625
+o   o   o   o   o   o   o   o   o   o   o   o   
+#hs 1.2000000476837158203125
+#hs 1.2999999523162841796875 12 24
+o  o  o  o  o  o  o  o  o o o o o o o o o o o o 
+#hs 1.5
+#hs 1 12 24
+X     X     X           o  x  x  x  o  x  x  x  
+#begingogo 12 12
+#hs 2 12 12
+#hs 1 12 18
+o           X     o     o  x  x     o     x     
+o  x  x     o  o  x     o  o  x  x  o  x  x     
+o  x  o  o  x     o  x  o  o  x     o  o  x  x  
+o  o  x  o  x  o  o  o  x  o  o  o  x  x  o  o  
+x     x     o  x  x     o  x  x  x  o     x  x  
+x     o  o  x  o  x     x     x x x o     x     
+#endgogo
+o     o  o  o     o           o  o  o     o     
+o     x           O     o  o  x  x  o  o  x  x  
+#begingogo
+<===========================>       o   o   o   
+x   o   o   x   o   o   x  o  o  o  x  o  o  o  
+o     x     x x x x x x o     x     x x x o     
+x x x o     x x x o                 O           
+(=====================)             X           
+#endgogo 12 42
+O           X     O           O           O     
+o     o  o  o     o           o     o     x     
+o     o  o  o     o                 X           
+o                                         o     
+                        o           o           
+o                 o  o  o           o  o  o     
+      o  o  o     x  x  o  o  o     X           
+o     x  x  o     x     o  x  x     o  x  x  x  
+o     x  x  o     x     o  x  x     o  x  x  x  
+o           x  x  x  x  x  x  x  x  o  o  o  o  
+#hs 1.5
+#hs 1 12 24
+X     X     X                                   
+o           x     o           x           o     
+      x           o           x           o     
+o  x  o  o  x     o  x  o  o  x     o  x  o  o  
+        O       X       X       X       X       
+#begingogo
+O     o     x  x  o     x  x  o  o  x     x  x  
+o     x     o  o  x  o  x     x x x o     x     
+#endgogo
+o     o  o  o     o           o     o     o     
+o     x           x     o  o  o  o  x  x  x  x  
+#begingogo
+<===========================>       o   x   x   
+o   x   x   o   x   x   o  o  x  x  o  o  x  x  
+o  o  x  o  o  x  o  o  x o o o  x  o o o x     
+      o  o  x  x  o     x  x  o     x     o     
+      o     x  o  x  x  o  o  x  o  x  x  o  o  
+x  o  x  x  o  o  x  x  o o o o o o x     O     
+#endgogo
+#hs 1.10000002384185791015625
+#hs 1.2000000476837158203125 12 24
+      O     O           o  x  o  x  o  x  o  x  
+#hs 1.2999999523162841796875 12 24
+o  x  o  x  o  x  o  x  o  x  o  x  O           
+#begingogo
+#hs 1.5
+#hs 1 12 36
+X        X        X        X        o  o  o  o  
+#hs 1.5
+#hs 1 12 36
+O        O        O        O        o o o o o o 
+#hs 1.5
+#hs 1 12 36
+X        X        X        X        x     x  o  
+#hs 1.5 12 36
+o  x  x  x  o  x  x  x  o  x  x  x  O           
+#hs 1
+o     o  x  o o o x     o  x     x  o  o  x x x 
+o     x  o  x o o o     x  o  o  o  x x x o     
+#newline
+x  o  x  o  o  o  x  o  o  o  x  o  o  o  x     
+      o  x  o     o x x x     x  x  o  o  o     
+x  o  x  o  o  o  x  o  o  o  x  o  o  x  o     
+      o  x  o     o o x x     x  x  o  o  o     
+x  o  x  o  o  o  x  o  o  o  x  o  o  o  x     
+      o  x  o     o x x x     x  x  o  o  x     
+x  x  o  o  o  o  o  o  x  x  o x x x     <=====
+================>       [@14====================
+#beatchar 48
+================================================]                                               x           x           x           x           x           x           x           x           
+#beatchar 12
+#hs 2 12 36
+o  x  o  x  o  x  o  x  o  o  o  o  X           
+#newline
+#endgogo
+#hs 1
+X        X        X        X        o       o   
+X        X        X        X        o   o   o   
+X        X        X        X        o       o o 
+x        x        o  o  x        x        o  o  
+o  x  x  o  x  x  o  x  x  o  x  x  o       o   
+o  x  x  o  x  x  o  x  x  o  x  x  o   o   o   
+x     o o o o     x     o  o  o     x     x     
+      x  x  x     o     x     x     o     o     
+#begingogo
+      x           o  o  o     o     o     x     
+#hs 3 12 6
+      X                                         
+#endgogo
+#hs 1
+                                                
